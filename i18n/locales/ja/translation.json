@@ -4,10 +4,12 @@
 			"Nokib Sarkar",
 			"Omotecho",
 			"RhAnish",
-			"YeBoy371"
+			"YeBoy371",
+			"もつもつどんな"
 		]
 	},
 	"title": "キャンプウィズNXT",
+	"Wikimedia Username": "ウィキメディアのユーザー名！",
 	"home": {
 		"welcome": "{{name}} さん、ようこそ",
 		"subtitle": "Taking jury experience to another level",
@@ -43,6 +45,8 @@
 		"name": "名前",
 		"startDate": "開始日",
 		"endDate": "終了日",
+		"coordinators": "コーディネーター",
+		"description": "説明",
 		"edit": "編集"
 	},
 	"project": {
