@@ -31,7 +31,7 @@
 	},
 	"login": {
 		"title": "راځه چې پيل يې کړو!",
-		"loginWithWikimedia": "د ويکيپېډيا له لارې ورننوتل",
+		"loginWithWikimedia": "ويکي‌رسنۍ سره ورننوتل",
 		"afterLoginRedirect": "د دې بهير څخه وروسته به تاسو لاندې مخونو ته مخگرځ شئ:",
 		"loginDisclaimer": "په ننوتلو سره تاسو زموږ <0>Terms of Service</0> او <1>Privacy Policy</1> سره د همغږۍ ښودنه کوئ."
 	},
